@@ -47,6 +47,11 @@ The directions will be displayed in the map using Google Map Web Service map  pr
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_2/Documentation/directions.png)
 
+Code Quality: Checking the quality of the code usingJavaScript Code Quality ToolJSLint 
+http://www.jslint.com/
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_2/Documentation/code%20check.png)
+
 
 
 
