@@ -29,7 +29,7 @@ On the user clicking "Register", the user is navigated to the registration page,
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_7/Documents/Android%20registration.png)
 
-On clicking "Login" the user is navigated to the login page where basic validation takes place on which the user is redirected to the "Home" page.
+### On clicking "Login" the user is navigated to the login page where basic validation takes place on which the user is redirected to the "Home" page.
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_7/Documents/Login%20web.png)
 
@@ -49,7 +49,7 @@ On clicking "Login" the user is navigated to the login page where basic validati
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_7/Documents/login.png)
 
-On successfull "Login" the user gets to the home page in which the folllowing API's are used: OMDB and Google Text to Speech.
+### On successfull "Login" the user gets to the home page in which the following API's are used: OMDB and Google Text to Speech.
 
 On the user entering the input as the movie name, the following movie details are displayed:movie name, release date, suggested movies, rating given to the movie. The Second API i.e Google text to speech takes the movie name as input and returns the voice of the movie name as output.
 
@@ -66,19 +66,23 @@ On the user entering the input as the movie name, the following movie details ar
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_7/Documents/output.png)
 
-The user can click on the movie icon below to listen to the sound tracks of the movie and can also buy the movie from the amazon application.
+### The user can click on the movie icon below to listen to the sound tracks of the movie and can also buy the movie from the amazon application.
 
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_7/Documents/output2a.png)
 
 
+
+
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_7/Documents/Output2b.png)
+
 
 
 ### Emulator Screenshots:
 
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_7/Documents/and%201%20(1).jpeg)
+
 
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_7/Documents/and%201%20(2).jpeg)
