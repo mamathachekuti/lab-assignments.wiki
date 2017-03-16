@@ -9,7 +9,7 @@
 
 A hybrid has been created with OMDB and text to speech API while cordova plugin has been implemented with GeoLocation.
 
-The main page consists of login and registration buttons.
+The main page consists of login and register buttons.
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_8/documents/welcome.png)
 
