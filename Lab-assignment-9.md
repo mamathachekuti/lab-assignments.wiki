@@ -41,5 +41,10 @@ The output from this REST service will be the JSON data and this need to be chan
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_9/Documentation/gender1.JPG)
 
+Another input is taken which gives the following output:
 
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_9/Documentation/gender3.JPG)
 
+Taking another input gives the corresponding output:
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_9/Documentation/gender4.JPG)
