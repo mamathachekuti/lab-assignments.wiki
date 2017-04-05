@@ -32,4 +32,75 @@ Amazon Web Services, MongoDB, Webstorm, Node.JS, Html, CSS
 
 * This application is deployed in Amazon AWS with WAR file given below. 
 
+### ADMIN LOGIN SCREEN:
+
+* LOGIN PAGE
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/final%20login.JPG)
+
+
+* LOGIN PAGE WITH VALID DETAILS:
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/login%20details.JPG)
+
+Initially the connection is made to MongoDB by specifying the respective Collection Name.(Mongo URL: mongodb://user1:user1@ds151450.mlab.com:51450/database1). If there are no details then null values are displayed in Home screen.Once admin is logged in successfully, the admin can view student details which are fetched from MongoDB.
+
+DATABASE SETUP:
+
+To add student details, admin has to successfully login to the application. The admin has to enter student details and on submission of the form, the details are stored in Mongo DB and the same is displayed in Home screen
+
+Registering student details:
+
+Student 1:
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/registering.JPG)
+
+Details stored in MONGODB:
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/with%201%20registeration.JPG)
+
+Registeration of another Student:
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/2nd%20registering.JPG)
+
+MONGODB of two students added:
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/user%202%20mlab.JPG)
+
+Home Screen of view the details of the students on clicking "VIEW DETAILS"
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/home.JPG)
+
+Home Screen after adding few other student details:
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/home%20with%20added%20users.JPG)
+
+DELETION:
+
+The admin can delete the student from the Home Screen and the result is reflected in MONGODB and home screen as well.
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/to%20delete.JPG)
+
+On successfull deletion:
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/after%20deletion.JPG)
+
+UPDATION:
+
+One of the student name is updated i.e saisena named is changed to sai.
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/update%20information.JPG)
+
+On successfull updation: 
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/updated.JPG)
+
+
+
+
+
+
+
+
+
 
