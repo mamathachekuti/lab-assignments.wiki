@@ -67,11 +67,7 @@ MONGODB of two students added:
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/user%202%20mlab.JPG)
 
-Home Screen of view the details of the students on clicking "VIEW DETAILS"
-
-![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/home.JPG)
-
-Home Screen after adding few other student details:
+Home Screen to view the details of the additional students on clicking "VIEW DETAILS"
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/home%20with%20added%20users.JPG)
 
@@ -80,6 +76,10 @@ DELETION:
 The admin can delete the student from the Home Screen and the result is reflected in MONGODB and home screen as well.
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/to%20delete.JPG)
+
+Output on clicking "delete"
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/success%20deletion.JPG)
 
 On successfull deletion:
 
@@ -94,6 +94,14 @@ One of the student name is updated i.e saisena named is changed to sai.
 On successfull updation: 
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/updated.JPG)
+
+REFERENCES:
+
+http://stackoverflow.com
+
+https://mlab.com
+
+https://aws.amazon.com/
 
 
 
