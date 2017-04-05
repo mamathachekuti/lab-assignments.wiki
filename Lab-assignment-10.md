@@ -32,6 +32,19 @@ Amazon Web Services, MongoDB, Webstorm, Node.JS, Html, CSS
 
 * This application is deployed in Amazon AWS with WAR file given below. 
 
+RAR FILE: https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/source/MongoRestApplication.zip
+
+Once the application is deployed successfully in AWS a link is generated. Through which any one can access to the application.
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/aws1.GIF)
+
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/aws.GIF)
+
+
+![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/aws2.GIF)
+
+
 ### ADMIN LOGIN SCREEN:
 
 * LOGIN PAGE
@@ -39,17 +52,17 @@ Amazon Web Services, MongoDB, Webstorm, Node.JS, Html, CSS
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/final%20login.JPG)
 
 
-* LOGIN PAGE WITH VALID DETAILS:
+* ### LOGIN PAGE WITH VALID DETAILS:
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/login%20details.JPG)
 
 Initially the connection is made to MongoDB by specifying the respective Collection Name.(Mongo URL: mongodb://user1:user1@ds151450.mlab.com:51450/database1). If there are no details then null values are displayed in Home screen.Once admin is logged in successfully, the admin can view student details which are fetched from MongoDB.
 
-DATABASE SETUP:
+### DATABASE SETUP:
 
 To add student details, admin has to successfully login to the application. The admin has to enter student details and on submission of the form, the details are stored in Mongo DB and the same is displayed in Home screen
 
-Registering student details:
+### Registering student details:
 
 Student 1:
 
@@ -59,7 +72,7 @@ Details stored in MONGODB:
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/with%201%20registeration.JPG)
 
-Registeration of another Student:
+### Registeration of another Student:
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/2nd%20registering.JPG)
 
@@ -71,7 +84,7 @@ Home Screen to view the details of the additional students on clicking "VIEW DET
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/home%20with%20added%20users.JPG)
 
-DELETION:
+### DELETION:
 
 The admin can delete the student from the Home Screen and the result is reflected in MONGODB and home screen as well.
 
@@ -85,7 +98,7 @@ On successfull deletion:
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/after%20deletion.JPG)
 
-UPDATION:
+### UPDATION:
 
 One of the student name is updated i.e saisena named is changed to sai.
 
@@ -95,7 +108,11 @@ On successfull updation:
 
 ![](https://github.com/mamathachekuti/lab-assignments/blob/master/Assignment_10/documentation/updated.JPG)
 
-REFERENCES:
+### AMAZON URL:
+
+ URL: Sample-env-1.niarpy8vve.us-west-2.elasticbeanstalk.com 
+
+### REFERENCES:
 
 http://stackoverflow.com
 
